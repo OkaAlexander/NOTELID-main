@@ -1,13 +1,54 @@
 "use client";
 
+import {
+  Droplets,
+  Microscope,
+  FlaskConical,
+  Sprout,
+  ShieldCheck,
+  HeartPulse,
+  GraduationCap,
+  Users,
+  Globe,
+  ChevronLeft,
+  ChevronRight,
+} from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback } from "react";
 import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Card } from "@/components/ui/Card";
 import { FadeIn } from "@/components/common/FadeIn";
 import { areasOfOperation } from "@/data/areas-of-operation";
+
+const iconMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
+  Droplets,
+  Microscope,
+  FlaskConical,
+  Sprout,
+  ShieldCheck,
+  HeartPulse,
+  GraduationCap,
+  Users,
+  Globe,
+};
+
+function AreaCard({ area }: { area: (typeof areasOfOperation)[number] }) {
+  const Icon = iconMap[area.icon];
+
+  return (
+    <div className="group h-full rounded-lg border border-slate-200 bg-white p-6 transition-all duration-200 hover:border-primary-300 hover:shadow-md">
+      <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-primary-50 text-primary-600 transition-colors group-hover:bg-primary-100">
+        {Icon && <Icon size={22} />}
+      </div>
+      <h3 className="text-base font-semibold text-slate-900 mb-2 font-[family-name:var(--font-heading)]">
+        {area.title}
+      </h3>
+      <p className="text-sm text-slate-500 leading-relaxed">
+        {area.description}
+      </p>
+    </div>
+  );
+}
 
 export function AreasCarousel() {
   const [emblaRef, emblaApi] = useEmblaCarousel({
@@ -29,17 +70,10 @@ export function AreasCarousel() {
         </FadeIn>
 
         {/* Desktop: 3-column grid */}
-        <div className="hidden lg:grid lg:grid-cols-3 gap-6">
+        <div className="hidden lg:grid lg:grid-cols-3 gap-5">
           {areasOfOperation.map((area) => (
             <FadeIn key={area.id}>
-              <Card className="p-6 h-full">
-                <h3 className="text-base font-semibold text-slate-900 mb-3 font-[family-name:var(--font-heading)]">
-                  {area.title}
-                </h3>
-                <p className="text-sm text-slate-600 leading-relaxed">
-                  {area.description}
-                </p>
-              </Card>
+              <AreaCard area={area} />
             </FadeIn>
           ))}
         </div>
@@ -53,14 +87,7 @@ export function AreasCarousel() {
                   key={area.id}
                   className="flex-[0_0_85%] min-w-0 sm:flex-[0_0_48%]"
                 >
-                  <Card className="p-5 h-full">
-                    <h3 className="text-base font-semibold text-slate-900 mb-2 font-[family-name:var(--font-heading)]">
-                      {area.title}
-                    </h3>
-                    <p className="text-sm text-slate-600 leading-relaxed">
-                      {area.description}
-                    </p>
-                  </Card>
+                  <AreaCard area={area} />
                 </div>
               ))}
             </div>
