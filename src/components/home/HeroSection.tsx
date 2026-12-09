@@ -6,14 +6,14 @@ import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/Button";
 
 const slides = [
-  { src: "/images/slides/slide1.jpg", alt: "NOTEL ID agriculture program - community farming" },
-  { src: "/images/slides/newslide1.jpg", alt: "NOTEL ID program activity" },
-  { src: "/images/slides/slide2.jpg", alt: "NOTEL ID agriculture program - harvest celebration" },
-  { src: "/images/slides/newslide2.png", alt: "NOTEL ID community engagement" },
-  { src: "/images/slides/slide4.jpg", alt: "NOTEL ID agriculture program - field training" },
-  { src: "/images/slides/newslide3.jpg", alt: "NOTEL ID youth empowerment" },
-  { src: "/images/slides/slide5.jpg", alt: "NOTEL ID agriculture program - community outreach" },
-  { src: "/images/slides/slide6.jpg", alt: "NOTEL ID agriculture program - field gathering" },
+  { src: "/images/slides/slide1.jpg", alt: "Idea Focus agriculture program - community farming" },
+  { src: "/images/slides/newslide1.jpg", alt: "Idea Focus program activity" },
+  { src: "/images/slides/slide2.jpg", alt: "Idea Focus agriculture program - harvest celebration" },
+  { src: "/images/slides/newslide2.png", alt: "Idea Focus community engagement" },
+  { src: "/images/slides/slide4.jpg", alt: "Idea Focus agriculture program - field training" },
+  { src: "/images/slides/newslide3.jpg", alt: "Idea Focus youth empowerment" },
+  { src: "/images/slides/slide5.jpg", alt: "Idea Focus agriculture program - community outreach" },
+  { src: "/images/slides/slide6.jpg", alt: "Idea Focus agriculture program - field gathering" },
 ];
 
 export function HeroSection() {
@@ -65,11 +65,12 @@ export function HeroSection() {
       <Container className="relative py-16 md:py-24 lg:py-32">
         <div className="max-w-2xl">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight font-[family-name:var(--font-heading)]">
-            Creativity and Innovation
+            Sustainable Agriculture. Research. Community Development.
           </h1>
           <p className="mt-4 md:mt-6 text-base md:text-lg text-slate-200 leading-relaxed max-w-lg">
-            Empowering talented young people in Ghana through agriculture,
-            education, entrepreneurship, and technology.
+            A development-oriented agricultural enterprise contributing to
+            food safety, public health, economic empowerment and community
+            development in Ghana.
           </p>
           <div className="mt-6 md:mt-8 flex flex-wrap gap-3 md:gap-4">
             <Button href="/about">Learn More</Button>

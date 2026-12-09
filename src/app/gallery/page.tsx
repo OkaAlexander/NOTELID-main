@@ -7,7 +7,7 @@ import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "View photos from NOTEL ID programs, events, and community outreach activities across Ghana.",
+    "View photos from Idea Focus programs, events, and community outreach activities across Ghana.",
 };
 
 export default function GalleryPage() {

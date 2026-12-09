@@ -19,19 +19,19 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "NOTEL ID - Creativity and Innovation",
-    template: "%s | NOTEL ID",
+    default: "Idea Focus - Sustainable Agriculture, Research & Community Development",
+    template: "%s | Idea Focus",
   },
   description:
-    "NOTEL ID is a non-governmental organization based in Ghana, West Africa. We train talented, creative, and innovative young people in agriculture, entrepreneurship, and digital technology.",
-  metadataBase: new URL("https://notelid.vercel.app"),
+    "Idea Focus Company Ltd is a development-oriented agricultural enterprise contributing to sustainable agriculture, scientific research, food safety, public health, economic empowerment and community development in Ghana.",
+  metadataBase: new URL("https://notelid-main.vercel.app"),
   icons: {
     icon: "/favicon.svg",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "NOTEL ID",
+    siteName: "Idea Focus",
   },
 };
 

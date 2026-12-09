@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/Container";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Terms and conditions for the NOTEL ID website.",
+  description: "Terms and conditions for the Idea Focus website.",
 };
 
 export default function TermsPage() {
@@ -23,7 +23,7 @@ export default function TermsPage() {
               1. Acceptance of Terms
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              By accessing and using the NOTEL ID website, you accept and agree
+              By accessing and using the Idea Focus website, you accept and agree
               to be bound by these terms and conditions. If you do not agree to
               these terms, please do not use this website.
             </p>
@@ -32,8 +32,8 @@ export default function TermsPage() {
               2. Use of Website
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              This website is provided for informational purposes about NOTEL
-              ID and its programs. You agree to use this website only for lawful
+              This website is provided for informational purposes about Idea
+              Focus and its programs. You agree to use this website only for lawful
               purposes and in a manner that does not infringe upon the rights of
               others or restrict their use of the website.
             </p>
@@ -43,9 +43,9 @@ export default function TermsPage() {
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
               All content on this website, including text, images, logos, and
-              design elements, is the property of NOTEL ID unless otherwise
+              design elements, is the property of Idea Focus unless otherwise
               stated. You may not reproduce, distribute, or use any content from
-              this website without prior written permission from NOTEL ID.
+              this website without prior written permission from Idea Focus.
             </p>
 
             <h2 className="text-xl font-semibold text-slate-900 mt-8 mb-4 font-[family-name:var(--font-heading)]">
@@ -53,7 +53,7 @@ export default function TermsPage() {
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
               When you submit information through our contact or volunteer
-              forms, you grant NOTEL ID the right to use that information for
+              forms, you grant Idea Focus the right to use that information for
               the purpose of responding to your inquiry or processing your
               application. We will handle your information in accordance with
               our Privacy Policy.
@@ -63,10 +63,10 @@ export default function TermsPage() {
               5. Disclaimer
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              This website is provided on an &quot;as is&quot; basis. NOTEL ID
+              This website is provided on an &quot;as is&quot; basis. Idea Focus
               makes no warranties, expressed or implied, regarding the accuracy,
               completeness, or reliability of the information presented on this
-              website. NOTEL ID reserves the right to modify or update content
+              website. Idea Focus reserves the right to modify or update content
               at any time without prior notice.
             </p>
 
@@ -74,7 +74,7 @@ export default function TermsPage() {
               6. Limitation of Liability
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              NOTEL ID shall not be held liable for any damages arising from the
+              Idea Focus shall not be held liable for any damages arising from the
               use or inability to use this website, including but not limited to
               direct, indirect, incidental, or consequential damages.
             </p>
@@ -83,7 +83,7 @@ export default function TermsPage() {
               7. External Links
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              This website may contain links to external websites. NOTEL ID is
+              This website may contain links to external websites. Idea Focus is
               not responsible for the content, privacy practices, or terms of
               any third-party websites.
             </p>
@@ -102,7 +102,7 @@ export default function TermsPage() {
               9. Changes to Terms
             </h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              NOTEL ID reserves the right to update these terms at any time.
+              Idea Focus reserves the right to update these terms at any time.
               Changes will be posted on this page with an updated revision date.
               Continued use of the website after changes constitutes acceptance
               of the updated terms.

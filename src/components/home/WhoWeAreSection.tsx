@@ -7,10 +7,27 @@ export function WhoWeAreSection() {
     <section className="py-12 md:py-16 lg:py-24 bg-slate-50">
       <Container>
         <FadeIn>
-          <SectionHeading
-            title="Who are we?"
-            subtitle="NOTEL ID is a non-governmental organization based in Ghana west Africa. We train talented, creative, and innovative young people to build on their potential in the areas of agriculture, Entrepreneurship, and digital technology. We provide basic needs to students in the second cycle of education and tertiary education to ensure they have a good living and happy lifestyle."
-          />
+          <SectionHeading title="Who We Are" />
+          <div className="max-w-3xl mx-auto space-y-4 text-center">
+            <p className="text-slate-600 leading-relaxed">
+              Idea Focus Company Ltd is a development-oriented agricultural
+              enterprise established to contribute to sustainable agriculture,
+              scientific research, food safety, public health, economic
+              empowerment and community development.
+            </p>
+            <p className="text-slate-600 leading-relaxed">
+              We believe agriculture is much more than the cultivation of crops.
+              It is a powerful instrument for creating employment, reducing
+              poverty, improving nutrition, strengthening public health,
+              promoting scientific innovation and building economically
+              independent communities.
+            </p>
+            <p className="text-slate-600 leading-relaxed">
+              Our approach integrates agricultural production with research,
+              technology, food quality assurance, safe organic food production,
+              environmental sustainability and human capital development.
+            </p>
+          </div>
         </FadeIn>
       </Container>
     </section>

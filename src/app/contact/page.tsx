@@ -10,7 +10,7 @@ import { siteConfig } from "@/data/site-config";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with NOTEL ID. Located in Accra, Ghana. Reach us by phone, email, or through our contact form.",
+    "Get in touch with Idea Focus. Located in Accra, Ghana. Reach us by phone, email, or through our contact form.",
 };
 
 export default function ContactPage() {

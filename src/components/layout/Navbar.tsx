@@ -19,7 +19,7 @@ export function Navbar() {
             href="/"
             className="text-xl font-semibold tracking-tight text-primary-950 font-[family-name:var(--font-heading)]"
           >
-            NOTEL ID
+            Idea Focus
           </Link>
 
           {/* Desktop nav */}

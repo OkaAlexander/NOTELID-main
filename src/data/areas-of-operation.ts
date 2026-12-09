@@ -7,31 +7,66 @@ export interface AreaOfOperation {
 
 export const areasOfOperation: AreaOfOperation[] = [
   {
-    id: "agriculture",
-    title: "Agriculture",
+    id: "irrigation",
+    title: "Affordable Irrigation Technologies",
     description:
-      "We aim to train and support passionate yet underprivileged young people, encouraging them to develop an interest in agriculture (agribusiness) as a key source of income and to boost adequate food supplies for local and international consumption. To achieve this, we sponsor every interested person by providing a suitable environment, logistics, and startup capital within our scope of operation. These individuals must adhere to our flexible basic rules and regulations.",
+      "Promoting affordable irrigation technologies, including rain-gun sprinklers, water pumps and other appropriate systems to support year-round farming, increase productivity and reduce dependence on unpredictable rainfall.",
     image: "/images/areas/agriculture.jpeg",
   },
   {
-    id: "education",
-    title: "Education",
+    id: "agricultural-research",
+    title: "Agricultural Research and Innovation",
     description:
-      "We ensure that every passionate young person receives our full support in any field to excel in their educational career through creativity and innovation. We provide these young individuals with basic needs to help them manage their educational activities smoothly. However, we encourage them to take these fields seriously as side activities to help them achieve their goals in life.",
+      "Supporting practical and scientific research into improved crop varieties, soil health, irrigation efficiency, climate-smart agriculture, pest and disease management, sustainable production and modern farming technologies.",
     image: "/images/areas/education.jpg",
   },
   {
-    id: "entrepreneurship",
-    title: "Entrepreneurship",
+    id: "food-research",
+    title: "Food Research and Development",
     description:
-      "We aim to train and empower passionate young individuals to develop small-scale businesses for rapid growth. Young people with a dedicated entrepreneurial mindset are one of the most effective and quickest ways to eradicate poverty and reduce youth unemployment. We fervently hope that all young individuals in our program receive our support to boost their existing small-scale businesses and start new ones as well.",
+      "Promoting research into food composition, nutritional value, food quality, food preservation, processing technologies, food contamination, food safety and innovative ways of improving the quality and nutritional value of food.",
     image: "/images/areas/entrepreneurship.jpg",
   },
   {
-    id: "technology",
-    title: "Technology",
+    id: "organic-production",
+    title: "Safe Organic Food Production",
     description:
-      "In this modern era, technology directly creates jobs, with the ICT sector being one of the largest employers and expected to remain so. We support talented but underprivileged young people to unearth their true potential through creativity and innovation.",
+      "Encouraging responsible organic and sustainable food production, protecting soil and water resources, reducing unnecessary chemical exposure and promoting farming methods that support the production of safe, healthy and nutritious food.",
     image: "/images/areas/technology.jpg",
+  },
+  {
+    id: "food-safety",
+    title: "Food Safety and Quality Assurance",
+    description:
+      "Promoting Good Agricultural Practices, responsible pesticide management, proper pre-harvest intervals, hygienic food handling, traceability, quality control, appropriate storage and post-harvest management to minimise food contamination and food-related health risks.",
+    image: "/images/areas/agriculture.jpeg",
+  },
+  {
+    id: "public-health",
+    title: "Public Health and Nutrition",
+    description:
+      "Supporting initiatives that connect safe food production, good nutrition, disease prevention, health education and healthier communities. We recognise that food quality and agricultural practices have important implications for human health and wellbeing.",
+    image: "/images/areas/education.jpg",
+  },
+  {
+    id: "vocational-education",
+    title: "Vocational Education and Skills Development",
+    description:
+      "Creating opportunities for young people and eligible children of cooperating farmers to acquire practical and employable skills in tailoring, mechanics, carpentry, plumbing, fish farming, driving, building and construction, and other vocational disciplines.",
+    image: "/images/areas/entrepreneurship.jpg",
+  },
+  {
+    id: "youth-empowerment",
+    title: "Youth Economic Empowerment",
+    description:
+      "Promoting youth participation in agriculture, agribusiness, food processing, irrigation services, transportation, equipment maintenance, marketing and other productive economic activities.",
+    image: "/images/areas/technology.jpg",
+  },
+  {
+    id: "environmental-sustainability",
+    title: "Environmental Sustainability and Community Development",
+    description:
+      "Encouraging responsible water utilisation, soil conservation, sustainable land management, appropriate waste management, environmental protection and inclusive rural development.",
+    image: "/images/areas/agriculture.jpeg",
   },
 ];

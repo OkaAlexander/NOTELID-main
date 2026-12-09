@@ -69,7 +69,7 @@ export function VolunteerForm() {
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden hidden md:block">
               <Image
                 src="/images/general/bg-4.jpg"
-                alt="NOTEL ID volunteer activity"
+                alt="Idea Focus volunteer activity"
                 fill
                 className="object-cover"
                 sizes="50vw"

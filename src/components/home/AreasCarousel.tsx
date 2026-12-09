@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback } from "react";
@@ -26,37 +25,26 @@ export function AreasCarousel() {
     <section className="py-12 md:py-16 lg:py-24">
       <Container>
         <FadeIn>
-          <SectionHeading title="Areas of Operation" />
+          <SectionHeading title="Our Core Areas of Operation" />
         </FadeIn>
 
-        {/* Desktop: grid */}
-        <div className="hidden lg:grid lg:grid-cols-2 gap-8">
+        {/* Desktop: 3-column grid */}
+        <div className="hidden lg:grid lg:grid-cols-3 gap-6">
           {areasOfOperation.map((area) => (
             <FadeIn key={area.id}>
-              <Card>
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src={area.image}
-                    alt={area.title}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                  />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-semibold text-slate-900 mb-3 font-[family-name:var(--font-heading)]">
-                    {area.title}
-                  </h3>
-                  <p className="text-sm text-slate-600 leading-relaxed">
-                    {area.description}
-                  </p>
-                </div>
+              <Card className="p-6 h-full">
+                <h3 className="text-base font-semibold text-slate-900 mb-3 font-[family-name:var(--font-heading)]">
+                  {area.title}
+                </h3>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {area.description}
+                </p>
               </Card>
             </FadeIn>
           ))}
         </div>
 
-        {/* Mobile: carousel */}
+        {/* Mobile/Tablet: carousel */}
         <div className="lg:hidden">
           <div className="overflow-hidden" ref={emblaRef}>
             <div className="flex gap-4">
@@ -65,24 +53,13 @@ export function AreasCarousel() {
                   key={area.id}
                   className="flex-[0_0_85%] min-w-0 sm:flex-[0_0_48%]"
                 >
-                  <Card>
-                    <div className="relative aspect-[16/10]">
-                      <Image
-                        src={area.image}
-                        alt={area.title}
-                        fill
-                        className="object-cover"
-                        sizes="85vw"
-                      />
-                    </div>
-                    <div className="p-5">
-                      <h3 className="text-lg font-semibold text-slate-900 mb-2 font-[family-name:var(--font-heading)]">
-                        {area.title}
-                      </h3>
-                      <p className="text-sm text-slate-600 leading-relaxed">
-                        {area.description}
-                      </p>
-                    </div>
+                  <Card className="p-5 h-full">
+                    <h3 className="text-base font-semibold text-slate-900 mb-2 font-[family-name:var(--font-heading)]">
+                      {area.title}
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      {area.description}
+                    </p>
                   </Card>
                 </div>
               ))}

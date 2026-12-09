@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/Container";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy for the NOTEL ID website.",
+  description: "Privacy policy for the Idea Focus website.",
 };
 
 export default function PrivacyPolicyPage() {

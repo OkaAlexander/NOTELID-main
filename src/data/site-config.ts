@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "NOTEL ID",
-  tagline: "Creativity and Innovation",
+  name: "Idea Focus",
+  tagline: "Sustainable Agriculture. Research. Community Development.",
   description:
-    "NOTEL ID is a non-governmental organization based in Ghana, West Africa. We train talented, creative, and innovative young people in agriculture, entrepreneurship, and digital technology.",
+    "Idea Focus Company Ltd is a development-oriented agricultural enterprise contributing to sustainable agriculture, scientific research, food safety, public health, economic empowerment and community development.",
   contact: {
-    address: "NOTEL ID, Accra, Ghana",
+    address: "Idea Focus Company Ltd, Accra, Ghana",
     phone: "+233 59 859 5628",
     email: "info@focusnotel.com",
     website: "focusnotel.com",

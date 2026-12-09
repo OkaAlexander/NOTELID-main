@@ -8,7 +8,7 @@ import { successStories } from "@/data/success-stories";
 export const metadata: Metadata = {
   title: "Success Stories",
   description:
-    "Read the inspiring success stories of young people empowered by NOTEL ID programs across Ghana.",
+    "Read the inspiring success stories of young people empowered by Idea Focus programs across Ghana.",
 };
 
 export default function SuccessStoriesPage() {

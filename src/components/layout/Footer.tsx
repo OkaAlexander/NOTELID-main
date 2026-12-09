@@ -17,10 +17,9 @@ export function Footer() {
               {siteConfig.name}
             </h3>
             <p className="text-sm leading-relaxed text-slate-400 mb-6">
-              A Ghana-based NGO training talented, creative young people in
-              agriculture, entrepreneurship, and digital technology. We also
-              provide basic needs to secondary and tertiary students to support
-              their well-being.
+              A development-oriented agricultural enterprise contributing to
+              sustainable agriculture, scientific research, food safety, public
+              health, economic empowerment and community development in Ghana.
             </p>
             <SocialLinks />
           </div>
@@ -83,7 +82,7 @@ export function Footer() {
       <div className="border-t border-slate-800">
         <Container className="py-6">
           <p className="text-center text-xs text-slate-500">
-            &copy; <CopyrightYear /> NOTEL ID. All rights reserved.
+            &copy; <CopyrightYear /> Idea Focus Company Ltd. All rights reserved.
           </p>
         </Container>
       </div>
